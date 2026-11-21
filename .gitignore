@@ -1,0 +1,22 @@
+# PSCAD / EMTDC generated files
+*.gf42/
+*.gf46/
+*.gf81/
+*.emt
+*.out
+*.inf
+*.map
+*.log
+*.pscx~
+*.bak
+*.if*_x
+*.obj
+*.o
+*.mod
+*.lib
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
